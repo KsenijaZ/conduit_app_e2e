@@ -1,3 +1,16 @@
 node_modules
 example.json
 e2e.js
+
+# WordPress plugin development files
+prints-spirit-generator/wp-content/
+prints-spirit-generator/wp-config.php
+prints-spirit-generator/*.log
+prints-spirit-generator/tmp/
+prints-spirit-generator/.DS_Store
+prints-spirit-generator/Thumbs.db
+
+# Generated files
+prints-spirit-generator/ps-files/
+prints-spirit-generator/ps-private/
+prints-spirit-generator/ps-generated/
