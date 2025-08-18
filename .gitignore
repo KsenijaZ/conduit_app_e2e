@@ -2,6 +2,9 @@ node_modules
 example.json
 e2e.js
 
+# Test files
+test-ps-generator.php
+
 # WordPress plugin development files
 prints-spirit-generator/wp-content/
 prints-spirit-generator/wp-config.php

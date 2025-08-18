@@ -266,7 +266,8 @@ class PrintsSpiritGenerator {
                             'type' => 'text',
                             'label' => __('QR Code Data', 'prints-spirit-generator'),
                             'required' => false,
-                            'description' => __('Auto-generated WiFi QR code', 'prints-spirit-generator')
+                            'description' => __('Auto-generated WiFi QR code data', 'prints-spirit-generator'),
+                            'readonly' => true
                         )
                     )
                 )
